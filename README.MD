@@ -22,7 +22,7 @@ MRBC DeckBuilder is a tool designed for fans of **Monster Rancher Battle Card** 
 
 ---
 
-## ❓ FAQ
+## 🇺🇸 FAQ
 
 ### What is MRBC DeckBuilder?
 A tool to create and share decks, as well as download them to play in our Tabletop Simulator Mod.
@@ -42,7 +42,7 @@ Yes! Since it now works in the web browser, you can access it to create or edit 
 
 ---
 
-## 🌎 FAQ (Português)
+## 🇧🇷 FAQ (Português)
 
 ### O que é o MRBC DeckBuilder?
 Uma ferramenta para criar e compartilhar decks, além de baixá-los para jogar no nosso Mod para Tabletop Simulator.
@@ -59,13 +59,6 @@ Os decks agora são baixados para o local de download padrão e você pode movê
 
 ### O MRBC DeckBuilder funciona em Linux, Mac ou Mobile?
 Sim! Como agora funciona no navegador da web, você pode acessá-lo para criar ou editar decks em qualquer sistema operacional.
-
----
-
-## 📌 Contributing
-
-Pull Requests are welcome!  
-If you have suggestions for improvements, new features, or fixes, feel free to open an issue.
 
 ---
 
